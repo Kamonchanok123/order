@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เว็บสั่งซื้อสินค้า</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ร้านออนไลน์ของเรา</h1>
+        <div id="cart-info">
+            <button id="cart-button">ตะกร้าสินค้า (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+
+    <section class="product-list">
+        <h2>รายการสินค้า</h2>
+        <div class="product" data-id="1">
+            <img src="images/134.png" alt="สินค้า 1">
+            <h3>สินค้า 1</h3>
+            <p>ราคา: ฿500</p>
+            <button class="add-to-cart">เพิ่มในตะกร้า</button>
+        </div>
+        <div class="product" data-id="2">
+            <img src="images/888.jpg" alt="สินค้า 2">
+            <h3>สินค้า 2</h3>
+            <p>ราคา: ฿300</p>
+            <button class="add-to-cart">เพิ่มในตะกร้า</button>
+        </div>
+        <div class="product" data-id="3">
+            <img src="images/123.jpeg" alt="สินค้า 3">
+            <h3>สินค้า 3</h3>
+            <p>ราคา: ฿700</p>
+            <button class="add-to-cart">เพิ่มในตะกร้า</button>
+        </div>
+    </section>
+
+    <section id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <h2>ตะกร้าสินค้า</h2>
+            <div id="cart-items"></div>
+            <button id="checkout-button">ไปที่การชำระเงิน</button>
+            <button id="close-cart">ปิด</button>
+        </div>
+    </section>
+
+    <section id="checkout-section" class="checkout-section">
+        <h2>ฟอร์มชำระเงิน</h2>
+        <form id="checkout-form">
+            <label for="name">ชื่อ-นามสกุล:</label>
+            <input type="text" id="name" required>
+
+            <label for="address">ที่อยู่:</label>
+            <input type="text" id="address" required>
+
+            <label for="phone">เบอร์โทรศัพท์:</label>
+            <input type="text" id="phone" required>
+
+            <button type="submit">ยืนยันการสั่งซื้อ</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
